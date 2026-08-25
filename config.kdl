@@ -281,6 +281,8 @@ focus_follows_mouse true
 
 mouse_click_through true
 
+// osc133_command_selection false
+
 terminal {
     cursor_blink false
     font "JetBrainsMono NFM"
