@@ -269,7 +269,8 @@ load_plugins {
 }
 
 web_client {
-    font "monospace"
+    font "JetBrainsMono NFM"
+    font_size 15
 }
 
 default_mode "locked"
@@ -282,5 +283,7 @@ mouse_click_through true
 
 terminal {
     cursor_blink false
+    font "JetBrainsMono NFM"
+    font_size 16
     ligatures false
 }
