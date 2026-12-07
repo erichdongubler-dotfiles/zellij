@@ -286,4 +286,5 @@ terminal {
     font "JetBrainsMono NFM"
     font_size 16
     ligatures false
+    open_links_with_shift false
 }
